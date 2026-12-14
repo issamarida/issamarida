@@ -47,8 +47,8 @@ text{font:12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:var(--i
 <text class="m" x="44" y="380">top languages by commit</text>
 <pattern id="l0" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(-60)"><line class="hl" x1="0" y1="0" x2="0" y2="3"/></pattern>
 <text class="lg" x="44" y="408">python</text>
-<rect x="196" y="396" width="84.7" height="14" fill="url(#l0)" stroke="var(--ink)" stroke-width=".6"/>
-<text class="dim lg" x="288.7" y="408">77%</text>
+<rect x="196" y="396" width="84.8" height="14" fill="url(#l0)" stroke="var(--ink)" stroke-width=".6"/>
+<text class="dim lg" x="288.8" y="408">77%</text>
 <pattern id="l1" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(-30)"><line class="hl" x1="0" y1="0" x2="0" y2="3"/></pattern>
 <text class="lg" x="44" y="436">javascript</text>
 <rect x="196" y="424" width="17.9" height="14" fill="url(#l1)" stroke="var(--ink)" stroke-width=".6"/>
@@ -62,7 +62,7 @@ text{font:12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:var(--i
 <rect x="196" y="480" width="2.0" height="14" fill="url(#l3)" stroke="var(--ink)" stroke-width=".6"/>
 <text class="dim lg" x="204.8" y="492">1%</text>
 <text class="m" x="372" y="380">facts</text>
-<text x="372" y="412"><tspan class="b">1,200</tspan><tspan class="dim" dx="8" style="font-size:13px">contributions in 6 months</tspan></text>
+<text x="372" y="412"><tspan class="b">621</tspan><tspan class="dim" dx="8" style="font-size:13px">contributions past 30 days</tspan></text>
 <text x="372" y="442"><tspan class="b">78d</tspan><tspan class="dim" dx="8" style="font-size:13px">longest streak</tspan></text>
 <text x="372" y="472"><tspan class="b">78d</tspan><tspan class="dim" dx="8" style="font-size:13px">current streak</tspan></text>
 </svg>

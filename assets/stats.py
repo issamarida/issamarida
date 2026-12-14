@@ -157,7 +157,7 @@ def render(user):
         out.append(f'<text class="dim lg" x="{204 + 110 * frac:.1f}" y="{y + 12}">{frac:.0%}</text>')
 
     facts = [
-        (f'{sum(d["contributionCount"] for d in days):,}', "contributions in 6 months"),
+        (f'{sum(d["contributionCount"] for d in days[-30:]):,}', "contributions past 30 days"),
         (f"{longest}d", "longest streak"),
         (f"{current}d", "current streak"),
     ]
