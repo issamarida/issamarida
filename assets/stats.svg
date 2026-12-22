@@ -27,32 +27,32 @@ text{font:12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:var(--i
 <line class="grid" x1="92" y1="84.0" x2="668" y2="84.0"/>
 <line class="axis" x1="88" y1="84.0" x2="92" y2="84.0"/>
 <text class="dim ax" x="84" y="87.5" text-anchor="end">1500</text>
-<path class="area" d="M92,300 L92.0,300.0 C126.2,299.9 160.4,300.0 194.6,299.6 C228.8,299.1 263.0,297.8 297.2,296.1 C330.3,294.5 363.4,296.0 396.6,287.0 C430.8,277.8 465.0,248.6 499.2,227.4 C532.3,206.9 565.4,186.1 598.5,162.0 C621.7,145.2 644.8,125.2 668.0,106.8 L668.0,300Z"/>
-<path class="trend" d="M92.0,300.0 C126.2,299.9 160.4,300.0 194.6,299.6 C228.8,299.1 263.0,297.8 297.2,296.1 C330.3,294.5 363.4,296.0 396.6,287.0 C430.8,277.8 465.0,248.6 499.2,227.4 C532.3,206.9 565.4,186.1 598.5,162.0 C621.7,145.2 644.8,125.2 668.0,106.8"/>
+<path class="area" d="M92,300 L92.0,300.0 C126.0,299.9 160.0,300.0 194.0,299.6 C228.0,299.1 262.1,297.8 296.1,296.1 C329.0,294.5 361.9,296.0 394.8,287.0 C428.8,277.8 462.8,248.6 496.8,227.4 C529.8,206.9 562.7,187.4 595.6,162.0 C619.7,143.4 643.9,119.6 668.0,98.4 L668.0,300Z"/>
+<path class="trend" d="M92.0,300.0 C126.0,299.9 160.0,300.0 194.0,299.6 C228.0,299.1 262.1,297.8 296.1,296.1 C329.0,294.5 361.9,296.0 394.8,287.0 C428.8,277.8 462.8,248.6 496.8,227.4 C529.8,206.9 562.7,187.4 595.6,162.0 C619.7,143.4 643.9,119.6 668.0,98.4"/>
 <line class="axis" x1="92" y1="78" x2="92" y2="300"/>
 <line class="axis" x1="92" y1="300" x2="674" y2="300"/>
 <text class="dim ax" transform="translate(48 192.0) rotate(-90)" text-anchor="middle">total contributions</text>
 <line class="axis" x1="92.0" y1="300" x2="92.0" y2="304"/>
 <text class="dim ax" x="92.0" y="316" text-anchor="middle">jul 1</text>
-<line class="axis" x1="194.6" y1="300" x2="194.6" y2="304"/>
-<text class="dim ax" x="194.6" y="316" text-anchor="middle">aug 1</text>
-<line class="axis" x1="297.2" y1="300" x2="297.2" y2="304"/>
-<text class="dim ax" x="297.2" y="316" text-anchor="middle">sep 1</text>
-<line class="axis" x1="396.6" y1="300" x2="396.6" y2="304"/>
-<text class="dim ax" x="396.6" y="316" text-anchor="middle">oct 1</text>
-<line class="axis" x1="499.2" y1="300" x2="499.2" y2="304"/>
-<text class="dim ax" x="499.2" y="316" text-anchor="middle">nov 1</text>
-<line class="axis" x1="598.5" y1="300" x2="598.5" y2="304"/>
-<text class="dim ax" x="598.5" y="316" text-anchor="middle">dec 1</text>
+<line class="axis" x1="194.0" y1="300" x2="194.0" y2="304"/>
+<text class="dim ax" x="194.0" y="316" text-anchor="middle">aug 1</text>
+<line class="axis" x1="296.1" y1="300" x2="296.1" y2="304"/>
+<text class="dim ax" x="296.1" y="316" text-anchor="middle">sep 1</text>
+<line class="axis" x1="394.8" y1="300" x2="394.8" y2="304"/>
+<text class="dim ax" x="394.8" y="316" text-anchor="middle">oct 1</text>
+<line class="axis" x1="496.8" y1="300" x2="496.8" y2="304"/>
+<text class="dim ax" x="496.8" y="316" text-anchor="middle">nov 1</text>
+<line class="axis" x1="595.6" y1="300" x2="595.6" y2="304"/>
+<text class="dim ax" x="595.6" y="316" text-anchor="middle">dec 1</text>
 <text class="m" x="44" y="380">top languages by commit</text>
 <pattern id="l0" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(-60)"><line class="hl" x1="0" y1="0" x2="0" y2="3"/></pattern>
 <text class="lg" x="44" y="408">python</text>
-<rect x="196" y="396" width="83.8" height="14" fill="url(#l0)" stroke="var(--ink)" stroke-width=".6"/>
-<text class="dim lg" x="287.8" y="408">76%</text>
+<rect x="196" y="396" width="83.9" height="14" fill="url(#l0)" stroke="var(--ink)" stroke-width=".6"/>
+<text class="dim lg" x="287.9" y="408">76%</text>
 <pattern id="l1" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(-30)"><line class="hl" x1="0" y1="0" x2="0" y2="3"/></pattern>
 <text class="lg" x="44" y="436">javascript</text>
-<rect x="196" y="424" width="17.3" height="14" fill="url(#l1)" stroke="var(--ink)" stroke-width=".6"/>
-<text class="dim lg" x="221.3" y="436">16%</text>
+<rect x="196" y="424" width="17.2" height="14" fill="url(#l1)" stroke="var(--ink)" stroke-width=".6"/>
+<text class="dim lg" x="221.2" y="436">16%</text>
 <pattern id="l2" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(0)"><line class="hl" x1="0" y1="0" x2="0" y2="3"/></pattern>
 <text class="lg" x="44" y="464">gdscript</text>
 <rect x="196" y="452" width="6.3" height="14" fill="url(#l2)" stroke="var(--ink)" stroke-width=".6"/>
@@ -66,7 +66,7 @@ text{font:12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:var(--i
 <rect x="196" y="508" width="2.0" height="14" fill="url(#l4)" stroke="var(--ink)" stroke-width=".6"/>
 <text class="dim lg" x="205.0" y="520">1%</text>
 <text class="m" x="372" y="380">facts</text>
-<text x="372" y="412"><tspan class="b">685</tspan><tspan class="dim" dx="8" style="font-size:13px">contributions past 30 days</tspan></text>
-<text x="372" y="442"><tspan class="b">85d</tspan><tspan class="dim" dx="8" style="font-size:13px">longest streak</tspan></text>
-<text x="372" y="472"><tspan class="b">85d</tspan><tspan class="dim" dx="8" style="font-size:13px">current streak</tspan></text>
+<text x="372" y="412"><tspan class="b">730</tspan><tspan class="dim" dx="8" style="font-size:13px">contributions past 30 days</tspan></text>
+<text x="372" y="442"><tspan class="b">86d</tspan><tspan class="dim" dx="8" style="font-size:13px">longest streak</tspan></text>
+<text x="372" y="472"><tspan class="b">86d</tspan><tspan class="dim" dx="8" style="font-size:13px">current streak</tspan></text>
 </svg>
